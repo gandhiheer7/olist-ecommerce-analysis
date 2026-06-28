@@ -204,7 +204,7 @@ jupyter notebook notebooks/olist_eda.ipynb
 ## Author
 
 **Heer Gandhi**
-B.Tech Computer Engineering — Sardar Patel Institute of Technology, Mumbai (Expected 2027)
+B.Tech Computer Engineering — Sardar Patel Institute of Technology, Mumbai
 
 [![GitHub](https://img.shields.io/badge/GitHub-gandhiheer7-181717?logo=github&logoColor=white)](https://github.com/gandhiheer7)
 [![Tableau](https://img.shields.io/badge/Tableau-Public%20Profile-E97627?logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/heer.gandhi)
