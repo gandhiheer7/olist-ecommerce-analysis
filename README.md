@@ -59,9 +59,11 @@ Northern states (AM, RR, AP) average 2× the national delivery time (12.4 days).
 
 ---
 
-## Dashboard
+## Dashboard Preview
+![Dashboard](data/dashboard_preview.png)
+**[📊 View Live Interactive Dashboard on Tableau Public →](https://public.tableau.com/views/Olist_Business_Analysis_17825709896420/Dashboard1)**
 
-![Schema](data/schema_diagram.png)
+---
 
 | Panel | Chart Type | Business Question Answered |
 |---|---|---|
@@ -83,6 +85,12 @@ Northern states (AM, RR, AP) average 2× the national delivery time (12.4 days).
 | Visualisation | Tableau Public | Interactive BI dashboard (live link above) |
 | Notebook viz | Matplotlib, Seaborn | In-notebook charts per business question |
 | Version Control | GitHub | SQL files readable in browser without downloading |
+
+---
+
+## Data Structure & Schema
+Below is the relational schema for the Olist dataset, showing how the 8 tables connect.
+![Schema](data/schema_diagram.png)
 
 ---
 
