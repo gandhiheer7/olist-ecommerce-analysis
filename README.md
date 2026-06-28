@@ -9,10 +9,6 @@
 
 > Turning 100,000 raw transactional records into 4 executive-level business decisions — using SQL, Python, and Tableau.
 
-![Dashboard](data/dashboard_preview.png)
-
-**[📊 View Live Interactive Dashboard on Tableau Public →](https://public.tableau.com/views/Olist_Business_Analysis_17825709896420/Dashboard1)**
-
 ---
 
 ## The Business Problem
