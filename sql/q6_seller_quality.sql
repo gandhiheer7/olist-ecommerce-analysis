@@ -38,17 +38,6 @@ ORDER BY avg_review_score ASC,
          total_orders DESC            -- worst score first, then by volume
 LIMIT 10;
 
--- ============================================================
--- UPGRADE vs your original query:
--- + Added seller_city and seller_state (geographic context)
--- + Added low_score_count: number of 1-2 star reviews
--- + Added low_score_pct: % of orders that are badly reviewed
--- + Changed ORDER BY to sort by score first, then volume
---   (ensures the worst quality sellers appear first, not just
---   the ones with the most orders)
--- + Added avg_review_score < 3.5 filter to HAVING
---   (your original had no quality floor — just volume filter)
---
 -- EXPECTED OUTPUT:
 -- seller_id (hash) | city | state | orders | revenue | avg_score | low_pct
 -- 1ca7077d...      | ...  | ...   | 107    | 12324   | 2.27      | ~65%
